@@ -2,7 +2,7 @@
 
 🎓 **Étudiante en 3e année de Licence Informatique** — à la recherche d'un **stage PFE en développement Full-Stack ou Mobile** à partir du mois prochain.
 
-📫 **Contact** : [barounisouha28009@gmail.com](mailto:barounisouha28009@gmail.com)
+📫 **Contact** : [barounisouha28009@gmail.com](mailto:barounisouha28009@gmail.com) · [LinkedIn](https://www.linkedin.com/in/souhabarouni)
 
 Je conçois des applications **Web & Mobile** complètes, de l'architecture API/Base de données jusqu'à l'interface utilisateur, avec une attention particulière portée à l'expérience utilisateur, à la structuration du code et aux démonstrations fonctionnelles.
 
